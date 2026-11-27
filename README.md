@@ -5,6 +5,8 @@
 
 **零构建 · 零依赖 · 零后端 · 15 套风格 · 自动域名**
 
+**在线示例**：[https://crayonxiaoxin.github.io/Oh-My-Landing-Page](https://crayonxiaoxin.github.io/Oh-My-Landing-Page)
+
 Oh My Landing Page 是一个纯静态的域名占位页。它不收集信息、不提供假按钮、不展示任何品牌资产，只保留域名、一句标语、一个轮播词和页脚。设计上只借鉴参考站点的配色、字体与版式语言，而不是复制它们的界面。
 
 <a id="toc"></a>
@@ -137,6 +139,12 @@ URL 参数优先级高于 `config.style`。参数必须是有效的风格名，�
 | Vercel | Root Directory 选 `landing-page`；Framework: Other；Build Command 留空；Output Directory 保持默认 |
 
 部署后访问域名，页面会自动显示该域名，无需修改 `config.js`。如果想绑定 `www` 之外的子域名，也无需改代码。
+
+本项目已部署一个 GitHub Pages 示例，可直接查看实际效果：
+
+```text
+https://crayonxiaoxin.github.io/Oh-My-Landing-Page
+```
 
 `style-preview.html` 会随站点一起部署，但首页没有任何链接指向它。若不想公开预览面板，部署前删除该文件即可。
 
